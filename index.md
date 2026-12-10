@@ -1,9 +1,9 @@
 ---
 title: "Blind Vibe Coding"
-subtitle: "A Directory of 63 Resources for Building Apps Nonvisually with AI"
+subtitle: "A Directory of 64 Resources for Building Apps Nonvisually with AI"
 author: "Jamal Mazrui"
-date: "November 2026"
-version: "v1.11.0"
+date: "December 2026"
+version: "v1.12.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -31,7 +31,7 @@ Building your own tools is a real new option, but it does not excuse anyone from
 - [By the Numbers](#by-the-numbers)
 - [About this directory](#about-this-directory)
 - [Where to start](#where-to-start)
-- [Agents, add-ons, and skills](#agents-add-ons-and-skills) (14 resources)
+- [Agents, add-ons, and skills](#agents-add-ons-and-skills) (15 resources)
 - [AI coding tools](#ai-coding-tools) (7 resources)
 - [Articles and news](#articles-and-news) (8 resources)
 - [Communities and organizations](#communities-and-organizations) (6 resources)
@@ -47,9 +47,9 @@ Building your own tools is a real new option, but it does not excuse anyone from
 
 ## By the Numbers {#by-the-numbers}
 
-- 95% of the 63 resources are free.
+- 95% of the 64 resources are free.
 - 27 resources draw on a blind or low vision person's own experience.
-- Windows leads the platforms with 31 resources, followed by Mac with 27.
+- Windows leads the platforms with 32 resources, followed by Mac with 28.
 
 ## About this directory {#about-this-directory}
 
@@ -127,7 +127,7 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 
 - Cost: Free and open source (MIT license); you still need an AI coding tool, such as a Claude Pro, Max, or Team plan for Claude Code
 - Date: 2026
-- Description: A set of 79 AI agents in eight teams, plus more than 100 skills (108 counted on 30 September 2026), that check code for accessibility problems while an AI assistant writes it, aiming at WCAG 2.2 AA. They run in Claude Code, GitHub Copilot in Visual Studio Code and the command line, Gemini CLI, and Codex CLI, plus an MCP server with 24 scanning tools for Claude Desktop and other clients. Teams cover web code, Office documents, PDFs, Markdown, GitHub workflows, and developer tools, including an NVDA add-on specialist and a desktop accessibility specialist. One-line installers exist for Windows PowerShell and for Mac and Linux. It is led by Taylor Arndt and Jeff Bishop and built by and for the blind and low vision community. The project itself warns that AI checks cannot replace testing with real screen readers. Native iOS and Android apps are not yet covered.
+- Description: A set of 79 AI agents in eight teams, plus more than 100 skills (113 counted on 9 December 2026), that check code for accessibility problems while an AI assistant writes it, aiming at WCAG 2.2 AA. They run in Claude Code, GitHub Copilot in Visual Studio Code and the command line, Gemini CLI, and Codex CLI, plus an MCP server with 24 scanning tools for Claude Desktop and other clients. Teams cover web code, Office documents, PDFs, Markdown, GitHub workflows, and developer tools, including an NVDA add-on specialist and a desktop accessibility specialist. One-line installers exist for Windows PowerShell and for Mac and Linux. It is led by Taylor Arndt and Jeff Bishop and built by and for the blind and low vision community. The project itself warns that AI checks cannot replace testing with real screen readers. Native iOS and Android apps are not yet covered.
 - Evidence: Screen reader user community; Output checking only
 - Level: Intermediate
 - Platforms: Linux, Mac, web, Windows
@@ -147,9 +147,9 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 
 ### [Accessibility Skills for AI Agents](https://github.com/JamalMazrui/A11ySkills) {#res-accessibility-skills-for-ai-agents}
 
-- Cost: Free; each skill keeps its own license (142 MIT, 33 GNU Affero General Public License)
-- Date: September 2026
-- Description: A single screen-reader-friendly page gathering 175 accessibility skills for AI coding agents from 8 public collections, as published on 30 September 2026. Skills are grouped by topic, and each entry gives the skill's source, license, description and full text, so you can compare collections before installing any. One example is the forms skill from Mike Gifford's collection, with rules for labels, instructions, errors and required fields.
+- Cost: Free; each skill keeps its own license (157 MIT, 33 GNU Affero General Public License, 1 Apache License 2.0)
+- Date: December 2026
+- Description: A single screen-reader-friendly page gathering 191 accessibility skills for AI coding agents from 9 public collections, first gathered on 30 September 2026 and brought up to date on 9 December 2026. Skills are grouped by topic, and each entry gives the skill's source, license, description and full text, so you can compare collections before installing any. One example is the forms skill from Mike Gifford's collection, with rules for labels, instructions, errors and required fields.
 - Evidence: Output checking only
 - Level: Intermediate
 - Platforms: Linux, Mac, web, Windows
@@ -254,6 +254,16 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 - Platforms: Linux, Mac, web, Windows
 - Publisher: GitHub
 - Type: Documentation
+
+### [skills.sh: The Agent Skills Directory](https://skills.sh/) {#res-skills-sh-the-agent-skills-directory}
+
+- Cost: Free; each skill keeps its own license
+- Date: 2026
+- Description: Vercel's public directory of agent skills, ranked by how often each is installed with its command-line tool, `npx skills add`, which copies a skill into the skill folders of more than 40 agents at once, among them Claude Code, Codex, GitHub Copilot and Cursor; `npx skills find` searches it from a terminal. Each skill has a page with its description, its install command and its text. Nothing is submitted: a skill appears once people install it, so the board mostly reflects popular web, design and marketing work, and on 9 December 2026 none of its 600 most-installed skills was about accessibility. Search it by subject, or use a directory such as [Accessibility Skills for AI Agents](#res-accessibility-skills-for-ai-agents) for accessibility skills. A high install count is not a quality check, so read a skill's text before you install it.
+- Level: Intermediate
+- Platforms: Linux, Mac, web, Windows
+- Publisher: Vercel
+- Type: Directory
 
 ### [Swift Agents](https://github.com/Techopolis/swift-agents) {#res-swift-agents}
 
@@ -845,8 +855,9 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 
 Newest first. Within a group, entries with a known month come first, then the rest in alphabetical order.
 
-### 2026 (38 resources) {#2026-28-resources}
+### 2026 (39 resources) {#2026-28-resources}
 
+- [Accessibility Skills for AI Agents](#res-accessibility-skills-for-ai-agents) (December 2026)
 - [Homer Skills](#res-homer-skills) (November 2026)
 - [vmtest](#res-vmtest) (November 2026)
 - [audio-demo and sr-test](#res-audio-demo-and-sr-test) (November 2026)
@@ -858,7 +869,6 @@ Newest first. Within a group, entries with a known month come first, then the re
 - [I Never Thought I Would Say This, but I'm Going Back to Claude](#res-i-never-thought-i-would-say-this-but-i-m-going-back-to-claude) (October 2026)
 - [Learning Python with NVDA](#res-learning-python-with-nvda) (October 2026)
 - [PlanCake](#res-plancake) (October 2026)
-- [Accessibility Skills for AI Agents](#res-accessibility-skills-for-ai-agents) (September 2026)
 - [LipCoder: Voice-Enabled Coding Toolkit](#res-lipcoder-voice-enabled-coding-toolkit) (August 2026)
 - [AppleVis Extra 114: Blind Developer Showcase: A Chat with Ashley Cox of Simulcast](#res-applevis-extra-114-blind-developer-showcase-a-chat-with-ashley-cox-of-simulcast) (July 2026)
 - [AppleVis Extra 115: Blind Developer Showcase: A Chat with Quinton Williams of VAL: Voice, Alarm & Chimes](#res-applevis-extra-115-blind-developer-showcase-a-chat-with-quinton-williams-of-val-voice-alarm-chimes) (July 2026)
@@ -870,10 +880,6 @@ Newest first. Within a group, entries with a known month come first, then the re
 - [Git, GitHub CLI, and Copilot CLI](#res-git-github-cli-and-copilot-cli) (May 2026)
 - [How a Blind Developer Brought Artemis II to Life for Everyone](#res-how-a-blind-developer-brought-artemis-ii-to-life-for-everyone) (April 2026 or later)
 - [In-Process 10th March 2026](#res-in-process-10th-march-2026) (March 2026)
-- [Road to the National Coding Symposium 2026: BT Code](#res-road-to-the-national-coding-symposium-2026-bt-code) (2026)
-- [Taylor's Teardowns: Xcode Intelligence](#res-taylor-s-teardowns-xcode-intelligence) (March 2026)
-- [How This Visually Impaired Engineer Uses Claude Code to Make His Life More Accessible](#res-how-this-visually-impaired-engineer-uses-claude-code-to-make-his-life-more-accessible) (February 2026)
-- [Using Claude with JAWS, ZoomText, and Fusion](#res-using-claude-with-jaws-zoomtext-and-fusion) (February 2026)
 - [Accessibility Agents](#res-accessibility-agents) (2026)
 - [Accessibility Skills by Mike Gifford](#res-accessibility-skills-by-mike-gifford) (2026)
 - [Adding an Accessibility Page to Your Repository](#res-adding-an-accessibility-page-to-your-repository) (2026)
@@ -883,8 +889,13 @@ Newest first. Within a group, entries with a known month come first, then the re
 - [Can We Talk About Vibe Coding?](#res-can-we-talk-about-vibe-coding) (2026)
 - [Community Access](#res-community-access) (2026)
 - [Git Going with GitHub](#res-git-going-with-github) (2026)
+- [How This Visually Impaired Engineer Uses Claude Code to Make His Life More Accessible](#res-how-this-visually-impaired-engineer-uses-claude-code-to-make-his-life-more-accessible) (February 2026)
+- [Road to the National Coding Symposium 2026: BT Code](#res-road-to-the-national-coding-symposium-2026-bt-code) (2026)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory) (2026)
 - [Swift Agents](#res-swift-agents) (2026)
+- [Taylor's Teardowns: Xcode Intelligence](#res-taylor-s-teardowns-xcode-intelligence) (March 2026)
 - [Use Claude Code with a Screen Reader](#res-use-claude-code-with-a-screen-reader) (2026)
+- [Using Claude with JAWS, ZoomText, and Fusion](#res-using-claude-with-jaws-zoomtext-and-fusion) (February 2026)
 
 ### 2025 (7 resources) {#2025-7-resources}
 
@@ -1049,7 +1060,7 @@ A resource appears under each platform it covers.
 - [Swift Agents](#res-swift-agents)
 - [Taylor's Teardowns: Xcode Intelligence](#res-taylor-s-teardowns-xcode-intelligence)
 
-### Linux (14 resources) {#linux-13-resources}
+### Linux (15 resources) {#linux-13-resources}
 
 - [Accessibility Agents](#res-accessibility-agents)
 - [Accessibility Skills by Mike Gifford](#res-accessibility-skills-by-mike-gifford)
@@ -1063,10 +1074,11 @@ A resource appears under each platform it covers.
 - [Git, GitHub CLI, and Copilot CLI](#res-git-github-cli-and-copilot-cli)
 - [GitHub Copilot for Visual Studio Code](#res-github-copilot-for-visual-studio-code)
 - [Optimizing GitHub Copilot for Accessibility with Custom Instructions](#res-optimizing-github-copilot-for-accessibility-with-custom-instructions)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory)
 - [Use Claude Code with a Screen Reader](#res-use-claude-code-with-a-screen-reader)
 - [Visual Studio Code April 2024 (version 1.89)](#res-visual-studio-code-april-2024-version-1-89)
 
-### Mac (27 resources) {#mac-22-resources}
+### Mac (28 resources) {#mac-22-resources}
 
 - [Accessibility Agents](#res-accessibility-agents)
 - [Accessibility Skills by Mike Gifford](#res-accessibility-skills-by-mike-gifford)
@@ -1089,6 +1101,7 @@ A resource appears under each platform it covers.
 - [LipCoder: Voice-Enabled Coding Toolkit](#res-lipcoder-voice-enabled-coding-toolkit)
 - [No Sight Required: The Blind User's Guide to AI](#res-no-sight-required-the-blind-user-s-guide-to-ai)
 - [Optimizing GitHub Copilot for Accessibility with Custom Instructions](#res-optimizing-github-copilot-for-accessibility-with-custom-instructions)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory)
 - [Swift Agents](#res-swift-agents)
 - [Taylor's Teardowns: Xcode Intelligence](#res-taylor-s-teardowns-xcode-intelligence)
 - [Use Claude Code with a Screen Reader](#res-use-claude-code-with-a-screen-reader)
@@ -1101,7 +1114,7 @@ A resource appears under each platform it covers.
 - [Blind RSS and Vibe Coding: Accessible News Made Simple](#res-blind-rss-and-vibe-coding-accessible-news-made-simple)
 - [Road to the National Coding Symposium 2026: BT Code](#res-road-to-the-national-coding-symposium-2026-bt-code)
 
-### Web (25 resources) {#web-23-resources}
+### Web (26 resources) {#web-23-resources}
 
 - [A11y LLM Eval Report](#res-a11y-llm-eval-report)
 - [Accessibility Agents](#res-accessibility-agents)
@@ -1125,11 +1138,12 @@ A resource appears under each platform it covers.
 - [Meta's New Glasses & Tony Gebhard Discusses His New AI Training Book 'No Sight Required'](#res-meta-s-new-glasses-tony-gebhard-discusses-his-new-ai-training-book-no-sight-required)
 - [No Sight Required: The Blind User's Guide to AI](#res-no-sight-required-the-blind-user-s-guide-to-ai)
 - [Optimizing GitHub Copilot for Accessibility with Custom Instructions](#res-optimizing-github-copilot-for-accessibility-with-custom-instructions)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory)
 - [Smart Glasses, Perkins Braillers, and Vibe Coding](#res-smart-glasses-perkins-braillers-and-vibe-coding)
 - [Using Claude with JAWS, ZoomText, and Fusion](#res-using-claude-with-jaws-zoomtext-and-fusion)
 - [Vibe Coding with AI: How Blind Users Can Build Their Own Tools](#res-vibe-coding-with-ai-how-blind-users-can-build-their-own-tools)
 
-### Windows (31 resources) {#windows-23-resources}
+### Windows (32 resources) {#windows-23-resources}
 
 - [Accessibility Agents](#res-accessibility-agents)
 - [Accessibility Skills by Mike Gifford](#res-accessibility-skills-by-mike-gifford)
@@ -1155,6 +1169,7 @@ A resource appears under each platform it covers.
 - [No Sight Required: The Blind User's Guide to AI](#res-no-sight-required-the-blind-user-s-guide-to-ai)
 - [Optimizing GitHub Copilot for Accessibility with Custom Instructions](#res-optimizing-github-copilot-for-accessibility-with-custom-instructions)
 - [PlanCake](#res-plancake)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory)
 - [Turning Ideas into Assistive Tools with Vibe Coding](#res-turning-ideas-into-assistive-tools-with-vibe-coding)
 - [Use Claude Code with a Screen Reader](#res-use-claude-code-with-a-screen-reader)
 - [Using Claude with JAWS, ZoomText, and Fusion](#res-using-claude-with-jaws-zoomtext-and-fusion)
@@ -1220,6 +1235,7 @@ Alphabetical, ignoring a leading "A," "An," or "The." The category follows each 
 - [PlanCake](#res-plancake) (AI coding tools)
 - [Programmers Who Use Screen Readers in the Vibe Coding Era: Adaptation, Empowerment, and New Accessibility Landscape](#res-programmers-who-use-screen-readers-in-the-vibe-coding-era-adaptation-empowerment-and-new-accessibility-landscape) (Research)
 - [Road to the National Coding Symposium 2026: BT Code](#res-road-to-the-national-coding-symposium-2026-bt-code) (Podcasts and videos)
+- [skills.sh: The Agent Skills Directory](#res-skills-sh-the-agent-skills-directory) (Agents, add-ons, and skills)
 - [Smart Glasses, Perkins Braillers, and Vibe Coding](#res-smart-glasses-perkins-braillers-and-vibe-coding) (Podcasts and videos)
 - [Swift Agents](#res-swift-agents) (Agents, add-ons, and skills)
 - [Taylor's Teardowns: Xcode Intelligence](#res-taylor-s-teardowns-xcode-intelligence) (Articles and news)
