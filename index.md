@@ -1,9 +1,9 @@
 ---
 title: "Blind Vibe Coding"
-subtitle: "A Directory of 64 Resources for Building Apps Nonvisually with AI"
+subtitle: "A Directory of 65 Resources for Building Apps Nonvisually with AI"
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.12.0"
+version: "v1.13.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,7 +16,7 @@ image_alt: "Illustration: a Black woman wearing earbuds works at a desktop compu
 description: "A screen-reader-friendly directory of resources for blind and low vision people who use a screen reader and build apps with help from AI."
 ---
 
-This directory lists English-language resources for blind and low vision people who use a screen reader and want to build apps with help from AI, sometimes called "vibe coding." It covers guides, tools, courses, communities, podcasts, articles, and research, free and paid, for Windows, Mac, iOS, Android, Linux, and the web. Every resource explicitly mentions blindness, screen readers, or accessibility. Every resource was published or updated in 2024 or later, and every link was checked on 1 October 2026, the entries added on 3 October 2026 were checked that day, the two added on 4 October 2026 were checked that day, the one added on 6 October 2026 was checked that day, the two added on 11 November 2026 were checked that day, and the two added on 26 November 2026 were checked that day.
+This directory lists English-language resources for blind and low vision people who use a screen reader and want to build apps with help from AI, sometimes called "vibe coding." It covers guides, tools, courses, communities, podcasts, articles, and research, free and paid, for Windows, Mac, iOS, Android, Linux, and the web. Every resource explicitly mentions blindness, screen readers, or accessibility. Every resource was published or updated in 2024 or later, and every link was checked on 1 October 2026, the entries added on 3 October 2026 were checked that day, the two added on 4 October 2026 were checked that day, the one added on 6 October 2026 was checked that day, the two added on 11 November 2026 were checked that day, the two added on 26 November 2026 were checked that day, and the one added on 10 December 2026 was checked that day.
 
 A word about the name. Elsewhere, "blind vibe coding" has been used to mean letting an AI write code you never look at. Here the phrase is claimed in a positive sense, the way many communities have taken back a word: blind people building apps with AI, and checking the results by every nonvisual means available. That checking is the opposite of the careless habit the phrase has described.
 
@@ -31,7 +31,7 @@ Building your own tools is a real new option, but it does not excuse anyone from
 - [By the Numbers](#by-the-numbers)
 - [About this directory](#about-this-directory)
 - [Where to start](#where-to-start)
-- [Agents, add-ons, and skills](#agents-add-ons-and-skills) (15 resources)
+- [Agents, add-ons, and skills](#agents-add-ons-and-skills) (16 resources)
 - [AI coding tools](#ai-coding-tools) (7 resources)
 - [Articles and news](#articles-and-news) (8 resources)
 - [Communities and organizations](#communities-and-organizations) (6 resources)
@@ -47,9 +47,9 @@ Building your own tools is a real new option, but it does not excuse anyone from
 
 ## By the Numbers {#by-the-numbers}
 
-- 95% of the 64 resources are free.
+- 95% of the 65 resources are free.
 - 27 resources draw on a blind or low vision person's own experience.
-- Windows leads the platforms with 32 resources, followed by Mac with 28.
+- Windows leads the platforms with 33 resources, followed by Mac with 28.
 
 ## About this directory {#about-this-directory}
 
@@ -93,7 +93,7 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 4. Hear how others did it in [Turning Ideas into Assistive Tools with Vibe Coding](#res-turning-ideas-into-assistive-tools-with-vibe-coding) and [DIY Accessibility: Adventures in Vibe Coding](#res-diy-accessibility-adventures-in-vibe-coding).
 5. New to programming? [Learning Python with NVDA](#res-learning-python-with-nvda) teaches Python inside NVDA itself.
 6. Before you write an NVDA add-on with AI, read [In-Process 10th March 2026](#res-in-process-10th-march-2026).
-7. To build full Windows programs with an AI, keyboard and screen reader first, see [HomerDev: the Homer Development Kit](#res-homerdev-the-homer-development-kit) and its [Homer Skills](#res-homer-skills), and review the plans your AI writes in [PlanCake](#res-plancake).
+7. To build full Windows programs with an AI, keyboard and screen reader first, see [HomerDev: the Homer Development Kit](#res-homerdev-the-homer-development-kit) and its [Homer Skills](#res-homer-skills), keep prompts and skills at hand in [BlindVibeCoding: a Database for DbDo](#res-blindvibecoding-a-database-for-dbdo), and review the plans your AI writes in [PlanCake](#res-plancake).
 
 ### Mac, iPhone, and iPad with VoiceOver {#mac-iphone-and-ipad-with-voiceover}
 
@@ -188,6 +188,17 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 - Platforms: Windows
 - Publisher: Kelly Ford
 - Type: Software
+
+### [BlindVibeCoding: a Database for DbDo](https://jamalmazrui.github.io/DbDoLibrary/) {#res-blindvibecoding-a-database-for-dbdo}
+
+- Cost: Free (CC BY-SA 4.0)
+- Date: December 2026
+- Description: A free database for DbDo, the Homer database program built for working by ear or by touch. It gathers what a blind builder hands to an AI in one place: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 9 workflows and the resources of this directory, all searched by full text. The skills include the 24 [Homer Skills](#res-homer-skills) in full and link to the others listed in [Accessibility Skills for AI Agents](#res-accessibility-skills-for-ai-agents). It is listed in the DbDo Library, so DbDo downloads and opens it in one step, and everything in it can be shared under its license.
+- Evidence: Designed for screen readers
+- Level: Beginner to advanced
+- Platforms: Windows
+- Publisher: Jamal Mazrui
+- Type: Database
 
 ### [A Closer Look at Axe MCP Server](https://www.deque.com/blog/a-closer-look-at-axe-mcp-server/) {#res-a-closer-look-at-axe-mcp-server}
 
@@ -855,9 +866,10 @@ Gaps. The evidence is strongest for Windows and Mac, terminal coding agents, Vis
 
 Newest first. Within a group, entries with a known month come first, then the rest in alphabetical order.
 
-### 2026 (39 resources) {#2026-28-resources}
+### 2026 (40 resources) {#2026-28-resources}
 
 - [Accessibility Skills for AI Agents](#res-accessibility-skills-for-ai-agents) (December 2026)
+- [BlindVibeCoding: a Database for DbDo](#res-blindvibecoding-a-database-for-dbdo) (December 2026)
 - [Homer Skills](#res-homer-skills) (November 2026)
 - [vmtest](#res-vmtest) (November 2026)
 - [audio-demo and sr-test](#res-audio-demo-and-sr-test) (November 2026)
@@ -968,10 +980,11 @@ A resource appears under each kind of evidence it has.
 - [vmtest](#res-vmtest)
 - [Weekend: Good Vibes](#res-weekend-good-vibes)
 
-### Designed for screen readers (9 resources) {#designed-for-screen-readers-4-resources}
+### Designed for screen readers (10 resources) {#designed-for-screen-readers-4-resources}
 
 - [audio-demo and sr-test](#res-audio-demo-and-sr-test)
 - [BlindPilot](#res-blindpilot)
+- [BlindVibeCoding: a Database for DbDo](#res-blindvibecoding-a-database-for-dbdo)
 - [Git Going with GitHub](#res-git-going-with-github)
 - [Homer Skills](#res-homer-skills)
 - [HomerDev: the Homer Development Kit](#res-homerdev-the-homer-development-kit)
@@ -1143,7 +1156,7 @@ A resource appears under each platform it covers.
 - [Using Claude with JAWS, ZoomText, and Fusion](#res-using-claude-with-jaws-zoomtext-and-fusion)
 - [Vibe Coding with AI: How Blind Users Can Build Their Own Tools](#res-vibe-coding-with-ai-how-blind-users-can-build-their-own-tools)
 
-### Windows (32 resources) {#windows-23-resources}
+### Windows (33 resources) {#windows-23-resources}
 
 - [Accessibility Agents](#res-accessibility-agents)
 - [Accessibility Skills by Mike Gifford](#res-accessibility-skills-by-mike-gifford)
@@ -1152,6 +1165,7 @@ A resource appears under each platform it covers.
 - [Blind Apps](#res-blind-apps)
 - [Blind Developer Creates Seamless Windows on Mac Experience](#res-blind-developer-creates-seamless-windows-on-mac-experience)
 - [BlindPilot](#res-blindpilot)
+- [BlindVibeCoding: a Database for DbDo](#res-blindvibecoding-a-database-for-dbdo)
 - [Bobby Singh – Finding Light Through NVDA](#res-bobby-singh-finding-light-through-nvda)
 - [A Closer Look at Axe MCP Server](#res-a-closer-look-at-axe-mcp-server)
 - [A Discussion Panel on Vibe Coding and Accessibility](#res-a-discussion-panel-on-vibe-coding-and-accessibility)
@@ -1203,6 +1217,7 @@ Alphabetical, ignoring a leading "A," "An," or "The." The category follows each 
 - [Blind Developer Creates Seamless Windows on Mac Experience](#res-blind-developer-creates-seamless-windows-on-mac-experience) (Podcasts and videos)
 - [Blind RSS and Vibe Coding: Accessible News Made Simple](#res-blind-rss-and-vibe-coding-accessible-news-made-simple) (Podcasts and videos)
 - [BlindPilot](#res-blindpilot) (AI coding tools)
+- [BlindVibeCoding: a Database for DbDo](#res-blindvibecoding-a-database-for-dbdo) (Agents, add-ons, and skills)
 - [Bobby Singh – Finding Light Through NVDA](#res-bobby-singh-finding-light-through-nvda) (Articles and news)
 - [Can We Talk About Vibe Coding?](#res-can-we-talk-about-vibe-coding) (Communities and organizations)
 - [A Closer Look at Axe MCP Server](#res-a-closer-look-at-axe-mcp-server) (Agents, add-ons, and skills)
